@@ -15,7 +15,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\ALB_Setup_v1.0.3.exe
 ## Install
 
 1. Exit **RaceHub** and **SimHub** from their system tray icons.
-2. Run `ALB_Setup_v1.0.3.exe` and review the administrator prompt. Setup needs access to the existing application folders. It checks the files before making changes.
+2. Run `ALB_Setup_v1.0.4.exe` and review the administrator prompt. Setup needs access to the existing application folders. It checks the files before making changes.
 3. Confirm the RaceHub and SimHub folders. If Setup detects a private or unrecognized ALB build, restore that build with its original package first.
 4. Open **Advanced LED Bridge → Launch RaceHub and SimHub** from the Start menu. In SimHub, open **Devices → Add new device → ALB** and select **ALB Forte Formula** or **ALB Forte GT Button Box**. If your ALB device already exists, open that entry to keep its saved profiles and selection.
 
