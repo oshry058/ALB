@@ -1,0 +1,28 @@
+Advanced LED Bridge (ALB) - proprietary freeware license
+DRAFT FOR LEGAL REVIEW BEFORE PUBLICATION
+
+Copyright (c) 2026 ALB contributors. All rights reserved.
+
+This license covers the ALB software, ALB Check, project documentation, and
+project artwork distributed by the ALB project owner. Third-party components
+are governed by their own notices and terms.
+
+You may install and use official ALB releases free of charge for personal,
+noncommercial use. You may share an unmodified official release, including
+its documentation, license, checksums, and notices, without charge. You may
+link to the project's official release page.
+
+ALB remains proprietary. No source code or trademark rights are granted.
+Selling, renting, offering commercial services with ALB, or distributing
+modified copies requires prior written permission from the project owner.
+Nothing in this license limits rights that applicable law gives you.
+
+RaceHub and SimHub are separate products. ALB Setup modifies selected files
+in the local RaceHub installation. Your rights to use those products and
+make or apply local modifications are governed by their respective terms
+and applicable law.
+
+ALB is provided as is, without warranties of any kind, to the extent
+permitted by law. To the extent permitted by law, the rightsholders are
+not liable for loss or damage resulting from its use. This license does
+not exclude statutory rights or liability that cannot lawfully be excluded.
