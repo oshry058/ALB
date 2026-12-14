@@ -1,0 +1,28 @@
+name: Bug report
+description: Report a problem installing or using ALB on a listed setup.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: This issue is public. Paste text only and omit serial numbers, private paths, raw logs, and download links. For security concerns, follow the repository's Security policy.
+  - type: input
+    id: alb-version
+    attributes:
+      label: ALB version
+      placeholder: "1.0.3"
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: ALB Check report
+      description: Paste the report from ALB Check if you can open it.
+      render: text
+  - type: textarea
+    id: observation
+    attributes:
+      label: Steps and what happened
+      description: Include the expected result, the actual result, and any short error message you reviewed.
+      render: text
+    validations:
+      required: true

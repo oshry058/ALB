@@ -1,0 +1,15 @@
+name: Feature request
+description: Suggest an improvement to ALB.
+title: "[Feature] "
+body:
+  - type: markdown
+    attributes:
+      value: For a wheel or base compatibility request, choose the ALB Check report form. This issue is public. Leave out personal details and attachments.
+  - type: textarea
+    id: request
+    attributes:
+      label: What would you like ALB to do?
+      description: Explain what you would use it for.
+      render: text
+    validations:
+      required: true
