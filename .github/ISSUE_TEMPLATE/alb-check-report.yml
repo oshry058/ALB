@@ -1,0 +1,15 @@
+name: ALB Check report
+description: Share a pasted ALB Check report for hardware compatibility review.
+title: "[ALB Check] "
+body:
+  - type: textarea
+    id: report
+    attributes:
+      label: ALB Check report
+      description: >-
+        This issue is public. In ALB Check, click inside the report, press
+        Ctrl+A and Ctrl+C, and paste the text here. Review it before submitting.
+        Leave out attachments, download links, serial numbers, and raw RaceHub logs.
+      render: text
+    validations:
+      required: true
