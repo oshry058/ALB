@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.1.0-beta.1 — Forte Formula Pro preview
+## [1.1.0-beta.1](https://github.com/oshry058/ALB/releases/tag/v1.1.0-beta.1) — Forte Formula Pro preview
 
 - Added a dedicated SimHub device for the Forte Formula Pro with 47 LED positions and ALB-branded wheel artwork.
 - Added opt-in installation for compatible builds starting at RaceHub 4.5.0 and SimHub 9.12.0. Setup checks the integration before applying changes.
